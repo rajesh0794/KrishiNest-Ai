@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+<title id="title">ArogyaSathi project overview</title><desc id="desc">Patient centered care connecting doctor review, consent-based records and emergency support.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#063b3a"/><stop offset="1" stop-color="#0d756b"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-opacity=".18"/></filter></defs>
+<rect width="1200" height="480" rx="28" fill="url(#bg)"/><circle cx="1055" cy="80" r="155" fill="#37c5a0" opacity=".11"/><circle cx="1170" cy="410" r="175" fill="#9ce4cf" opacity=".09"/>
+<text x="66" y="99" fill="#b8efdf" font-family="Arial,sans-serif" font-size="21" letter-spacing="4">HEALTHTECH · MOBILE FIRST</text>
+<text x="66" y="177" fill="white" font-family="Arial,sans-serif" font-size="62" font-weight="700">ArogyaSathi</text>
+<text x="69" y="220" fill="#d5f6eb" font-family="Arial,sans-serif" font-size="23">Precision Healthcare with AI Health Assessment</text>
+<text x="69" y="253" fill="#d5f6eb" font-family="Arial,sans-serif" font-size="23">and Emergency Care</text>
+<rect x="66" y="315" width="500" height="93" rx="18" fill="#ffffff" opacity=".13"/>
+<text x="88" y="354" fill="white" font-family="Arial,sans-serif" font-size="20">Understand reports  ·  Reach a doctor</text>
+<text x="88" y="383" fill="white" font-family="Arial,sans-serif" font-size="20">Control records  ·  Find emergency care</text>
+<rect x="776" y="49" width="273" height="397" rx="37" fill="#0b292f" stroke="#9ce4cf" stroke-width="4" filter="url(#s)"/>
+<rect x="795" y="74" width="235" height="347" rx="23" fill="#f5fbf8"/><rect x="866" y="60" width="94" height="10" rx="5" fill="#0b292f"/>
+<text x="817" y="113" fill="#14574e" font-family="Arial,sans-serif" font-size="17" font-weight="700">ArogyaSathi</text><circle cx="998" cy="108" r="14" fill="#dbf1e8"/>
+<text x="817" y="155" fill="#102f2c" font-family="Arial,sans-serif" font-size="22" font-weight="700">Care follows you.</text>
+<rect x="813" y="178" width="199" height="68" rx="13" fill="#e2f3ec"/><text x="829" y="204" fill="#135e53" font-family="Arial,sans-serif" font-size="15" font-weight="700">Your health summary</text><text x="829" y="227" fill="#426b64" font-family="Arial,sans-serif" font-size="13">Protected and ready to share</text>
+<rect x="813" y="260" width="93" height="79" rx="13" fill="#d3eee3"/><rect x="918" y="260" width="94" height="79" rx="13" fill="#d9e9f7"/>
+<text x="827" y="293" fill="#135e53" font-family="Arial,sans-serif" font-size="14" font-weight="700">AI guide</text><text x="930" y="293" fill="#265278" font-family="Arial,sans-serif" font-size="14" font-weight="700">Doctor</text><text x="827" y="316" fill="#52756b" font-family="Arial,sans-serif" font-size="12">Explain</text><text x="930" y="316" fill="#527085" font-family="Arial,sans-serif" font-size="12">Review</text>
+<rect x="813" y="354" width="199" height="46" rx="13" fill="#d85d59"/><text x="857" y="383" fill="white" font-family="Arial,sans-serif" font-size="17" font-weight="700">Emergency</text>
+</svg>
